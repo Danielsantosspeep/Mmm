@@ -1,0 +1,1 @@
+Cadastro, Feed, Chat, Músicas, Marketplace, Premium e Admin.
